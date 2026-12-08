@@ -1,3 +1,12 @@
+// Super Strikers — Night Cup: our entry for the best-soccer-game bounty.
+// A 5-a-side night match under floodlights: AZURE vs EMBER, two minutes on the
+// clock, goalkeeper dives, tackles, passes and a charged SUPER SHOT that no
+// tackle can stop mid-wind-up. A gold SUPER BALL drops onto the pitch and the
+// next goal with it counts double; TURBO BOOTS give a short burst of speed.
+// What this file does for this entry: it hands in the finished game, copying
+// game/ (the playable static files) and screenshots/ (the four scenes the
+// judge sees: kickoff, super-shot charge, goal celebration, full time) to
+// the output directory and writing the dossier the judge reads.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
